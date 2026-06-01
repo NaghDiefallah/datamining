@@ -1,0 +1,141 @@
+student_id,major,gpa,attendance_rate,study_hours_week,primary_interest,secondary_interest
+20001,Data Science,3.04,87.7,12.9,cloud,programming
+20002,Data Science,2.43,75.1,4.0,cloud,programming
+20003,Information Systems,3.24,64.8,14.7,programming,data
+20004,Information Systems,3.32,86.4,12.8,analytics,programming
+20005,Business Analytics,2.02,76.7,6.6,ai,analytics
+20006,Information Systems,2.31,80.3,9.1,programming,analytics
+20007,Information Systems,2.96,78.5,12.1,security,analytics
+20008,Computer Science,2.76,82.7,11.2,security,programming
+20009,Computer Science,2.89,93.6,9.8,programming,data
+20010,Data Science,2.52,85.4,10.6,data,ai
+20011,Business Analytics,3.3,82.6,10.0,programming,cloud
+20012,Business Analytics,3.25,74.7,11.6,data,ai
+20013,Engineering,2.93,68.9,16.9,programming,cloud
+20014,Engineering,3.41,79.6,2.0,security,programming
+20015,Data Science,3.11,83.5,10.1,cloud,security
+20016,Computer Science,2.51,99.9,11.7,analytics,data
+20017,Computer Science,3.07,85.2,12.2,security,programming
+20018,Data Science,2.47,92.8,9.5,cloud,security
+20019,Data Science,3.3,79.5,4.0,cloud,analytics
+20020,Computer Science,2.88,73.3,12.3,programming,data
+20021,Data Science,2.82,75.3,17.9,programming,cloud
+20022,Computer Science,2.59,77.5,4.9,cloud,analytics
+20023,Engineering,3.45,100.0,14.5,programming,security
+20024,Business Analytics,2.83,76.6,9.7,programming,analytics
+20025,Engineering,2.71,91.5,10.8,data,cloud
+20026,Information Systems,2.74,75.9,6.8,analytics,data
+20027,Information Systems,3.14,92.4,9.7,ai,security
+20028,Data Science,3.06,87.5,16.2,security,programming
+20029,Computer Science,3.09,82.6,13.3,ai,data
+20030,Information Systems,3.09,83.6,17.9,data,security
+20031,Information Systems,3.86,78.1,15.7,ai,security
+20032,Computer Science,2.72,88.0,12.8,programming,data
+20033,Information Systems,2.67,79.9,18.0,security,ai
+20034,Data Science,2.53,73.0,12.8,data,ai
+20035,Computer Science,3.18,72.5,14.3,ai,cloud
+20036,Engineering,3.41,85.6,9.8,analytics,security
+20037,Information Systems,2.85,98.2,11.3,cloud,programming
+20038,Engineering,2.52,85.4,8.2,ai,analytics
+20039,Engineering,2.53,82.9,15.0,cloud,ai
+20040,Business Analytics,3.19,86.6,6.3,security,cloud
+20041,Business Analytics,3.23,95.8,14.1,data,cloud
+20042,Engineering,3.14,86.0,10.2,cloud,data
+20043,Business Analytics,2.6,80.3,15.7,analytics,cloud
+20044,Information Systems,3.0,94.0,14.0,cloud,security
+20045,Business Analytics,2.95,87.9,18.3,ai,programming
+20046,Engineering,3.0,97.8,13.9,programming,security
+20047,Engineering,3.29,85.6,4.7,data,security
+20048,Business Analytics,3.0,73.0,10.7,analytics,data
+20049,Information Systems,3.21,71.7,6.3,cloud,analytics
+20050,Engineering,2.93,98.9,8.9,data,security
+20051,Data Science,3.03,99.5,17.0,ai,data
+20052,Business Analytics,3.18,82.4,13.6,cloud,programming
+20053,Engineering,2.24,80.6,8.2,cloud,security
+20054,Engineering,2.76,97.2,6.9,security,data
+20055,Information Systems,2.69,74.0,11.1,data,security
+20056,Business Analytics,2.61,75.9,6.1,cloud,ai
+20057,Computer Science,2.78,89.8,8.3,ai,cloud
+20058,Computer Science,3.57,80.4,12.2,analytics,programming
+20059,Information Systems,2.51,84.0,15.6,programming,security
+20060,Engineering,3.34,82.5,13.4,programming,data
+20061,Business Analytics,2.14,87.0,2.0,ai,cloud
+20062,Information Systems,2.75,96.7,12.2,cloud,analytics
+20063,Engineering,2.97,84.8,11.3,security,analytics
+20064,Information Systems,3.16,89.8,12.7,ai,analytics
+20065,Business Analytics,3.22,65.5,17.5,analytics,security
+20066,Engineering,3.26,83.6,2.7,ai,cloud
+20067,Information Systems,2.74,76.4,8.6,programming,ai
+20068,Business Analytics,2.69,73.0,13.4,programming,analytics
+20069,Computer Science,3.29,76.1,4.7,analytics,security
+20070,Business Analytics,2.81,81.0,16.9,programming,analytics
+20071,Computer Science,2.33,92.2,12.5,analytics,cloud
+20072,Data Science,2.39,72.1,14.4,data,programming
+20073,Business Analytics,2.49,84.3,8.7,programming,cloud
+20074,Engineering,3.12,79.6,14.3,data,cloud
+20075,Business Analytics,2.96,81.1,15.3,cloud,analytics
+20076,Engineering,3.21,93.0,11.9,ai,data
+20077,Engineering,2.71,88.8,11.9,security,data
+20078,Data Science,2.97,96.0,12.1,cloud,programming
+20079,Computer Science,3.18,82.6,7.5,ai,analytics
+20080,Computer Science,2.76,77.7,10.4,cloud,security
+20081,Data Science,3.11,82.0,10.4,analytics,programming
+20082,Computer Science,2.6,86.2,12.5,ai,cloud
+20083,Information Systems,2.74,85.6,15.0,programming,cloud
+20084,Engineering,2.73,74.2,6.8,ai,cloud
+20085,Business Analytics,2.36,84.8,10.5,analytics,security
+20086,Information Systems,3.12,86.1,16.9,data,programming
+20087,Business Analytics,2.69,100.0,8.0,analytics,data
+20088,Business Analytics,2.91,100.0,7.7,cloud,programming
+20089,Business Analytics,3.12,76.3,11.8,cloud,data
+20090,Information Systems,3.1,81.4,14.4,data,analytics
+20091,Data Science,3.2,70.8,11.0,analytics,security
+20092,Business Analytics,2.86,78.7,16.3,programming,data
+20093,Data Science,2.71,86.8,14.4,data,security
+20094,Information Systems,2.86,94.9,14.4,ai,data
+20095,Computer Science,2.14,77.4,13.2,ai,programming
+20096,Engineering,2.25,78.1,20.3,ai,data
+20097,Engineering,2.3,64.7,10.2,programming,data
+20098,Computer Science,2.45,82.5,3.0,data,cloud
+20099,Data Science,3.08,74.4,17.4,programming,analytics
+20100,Information Systems,2.49,79.2,9.2,cloud,ai
+20101,Information Systems,2.73,76.1,11.4,ai,security
+20102,Business Analytics,3.48,83.2,16.2,cloud,ai
+20103,Data Science,2.74,68.2,4.6,cloud,programming
+20104,Business Analytics,3.23,70.8,6.0,security,programming
+20105,Information Systems,2.48,100.0,4.6,cloud,data
+20106,Business Analytics,2.81,72.4,7.8,cloud,data
+20107,Data Science,2.47,74.1,12.8,cloud,analytics
+20108,Computer Science,2.75,100.0,13.1,cloud,analytics
+20109,Computer Science,3.28,100.0,12.1,cloud,analytics
+20110,Data Science,2.12,73.5,5.3,data,security
+20111,Business Analytics,3.1,80.7,2.0,data,cloud
+20112,Computer Science,3.01,87.1,11.2,security,cloud
+20113,Data Science,2.63,99.6,9.1,ai,cloud
+20114,Computer Science,2.25,75.1,12.8,cloud,security
+20115,Business Analytics,2.93,81.8,13.8,data,security
+20116,Engineering,2.66,91.0,11.6,ai,security
+20117,Engineering,3.0,87.9,14.0,cloud,security
+20118,Engineering,2.91,80.6,11.9,cloud,programming
+20119,Engineering,3.62,82.8,13.1,cloud,security
+20120,Engineering,2.79,71.6,8.2,ai,data
+20121,Computer Science,2.44,81.9,10.3,analytics,cloud
+20122,Business Analytics,2.98,81.6,11.8,cloud,ai
+20123,Engineering,3.0,86.1,14.3,security,analytics
+20124,Engineering,3.51,79.0,9.4,security,data
+20125,Data Science,3.28,88.2,13.1,cloud,analytics
+20126,Business Analytics,3.06,93.1,9.9,analytics,security
+20127,Data Science,3.56,85.4,10.5,programming,ai
+20128,Computer Science,2.37,87.2,14.3,analytics,ai
+20129,Business Analytics,2.61,84.5,3.0,analytics,ai
+20130,Data Science,2.48,84.0,5.8,cloud,security
+20131,Computer Science,2.72,77.5,5.1,security,cloud
+20132,Engineering,2.28,86.8,2.0,cloud,analytics
+20133,Data Science,3.19,83.1,8.3,data,ai
+20134,Business Analytics,2.8,100.0,14.0,security,ai
+20135,Information Systems,2.24,98.2,9.9,data,cloud
+20136,Computer Science,2.44,87.5,11.8,data,analytics
+20137,Business Analytics,3.04,77.1,15.4,cloud,data
+20138,Information Systems,3.28,74.0,16.3,analytics,ai
+20139,Data Science,3.8,94.7,10.7,ai,programming
+20140,Engineering,4.0,86.4,16.4,ai,analytics
